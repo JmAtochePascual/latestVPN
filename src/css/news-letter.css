@@ -1,0 +1,71 @@
+.news-letter {
+  padding-block: 4rem;
+
+  @media screen and (min-width: 1024px) {
+    padding-block: 8rem;
+  }
+
+  .news-letter__content {
+    padding: 4.8rem 2.4rem;
+    border-radius: 0.8em;
+    display: grid;
+    align-items: end;
+    gap: 2.4rem;
+    background-color: var(--color-white);
+    box-shadow: 0 0.8rem 2.4rem 0 rgba(0, 0, 0, 0.16);
+
+    @media screen and (min-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media screen and (min-width: 1024px) {
+      align-items: center;
+    }
+  }
+
+  .news-letter__text {
+    max-width: 48.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .news-letter__title {
+    font-size: 3.2rem;
+    font-weight: 600;
+
+    @media screen and (min-width: 768px) {
+      font-size: 3.6rem;
+    }
+
+    @media screen and (min-width: 1024px) {
+      font-size: 4rem;
+    }
+  }
+
+  .news-letter__subtitle {
+    color: var(--color-tertiary);
+  }
+
+  .news-letter__button {
+    padding: 1.4rem 4rem;
+    display: block;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 0.4rem;
+    color: var(--color-white);
+    background-color: var(--color-primary);
+    box-shadow: 0 0.4rem 2.4rem 0 rgba(245, 56, 56, 0.32);
+    transition: box-shadow 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 0.4rem 2.4rem 0 rgba(245, 56, 56, 0.6);
+    }
+
+    @media screen and (min-width: 768px) {
+      justify-self: end;
+      width: fit-content;
+    }
+  }
+}
