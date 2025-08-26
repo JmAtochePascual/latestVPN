@@ -6,6 +6,8 @@ import './css/hero.css';
 import './css/tags.css';
 import './css/about.css';
 import './css/plan.css';
+import './css/testimonials.css';
 import './css/map.css';
 import './css/news-letter.css';
 import './css/footer.css';
+import './js/sliper.js';
