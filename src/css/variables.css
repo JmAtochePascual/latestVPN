@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Rubik";
+  src: url("/assets/font/Rubik-VariableFont_wght.ttf") format("truetype");
+}
+
+:root {
+  --font-family: "Rubik";
+  --color-white: #fff;
+  --color-primary: #f53855;
+  --color-secondary: #0b132a;
+  --color-tertiary: #4f5665;
+  --color-quaternary: #dddddd;
+}
