@@ -4,4 +4,5 @@ import './css/reset.css';
 import './css/header.css';
 import './css/hero.css';
 import './css/tags.css';
+import './css/plan.css';
 
