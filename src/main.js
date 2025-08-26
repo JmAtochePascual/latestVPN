@@ -6,4 +6,4 @@ import './css/hero.css';
 import './css/tags.css';
 import './css/about.css';
 import './css/plan.css';
-
+import './css/map.css';
